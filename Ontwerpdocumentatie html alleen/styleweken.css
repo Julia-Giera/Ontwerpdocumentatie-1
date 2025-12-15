@@ -1,0 +1,110 @@
+/* ...existing code... */
+/* General Styling */
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    background: #000; /* neutral background so no green bar shows */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    /* background image sits behind the blurred translucent card */
+    background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+                url('pexels-esralogy-9714727.jpg') center/cover no-repeat;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    background: rgba(234, 182, 118, 0.55);
+    padding: 40px 50px 70px 50px;
+    padding-right: 420px; /* space to the right like the mock */
+    border-radius: 20px;
+    max-width: 920px;
+    width: 100%;
+    text-align: left;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.7);
+    color: #fff;
+}
+
+/* ...existing code... */
+
+.back-btn {
+    position: absolute;
+    right: 30px;
+    top: 40px;
+    width: 48px;
+    height: 48px;
+    background: rgba(234,182,118,0.95);
+    color: #5b2b03;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+/* new: next button styling, positioned under the back button */
+.next-btn {
+    position: absolute;
+    right: 30px;
+    top: 100px; /* below the back button */
+    width: 48px;
+    height: 48px;
+    background: rgba(234,182,118,0.95);
+    color: #5b2b03;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.next-btn:hover,
+.back-btn:hover {
+    transform: translateY(-3px);
+    background: rgba(234,160,90,0.98);
+}
+
+/* ...existing code... */
+
+/* Responsive adjustments for button spacing */
+@media (max-width: 1100px) {
+    .hero-content { padding-right: 40px; }
+    .back-btn { right: 20px; top: 24px; }
+    .next-btn { right: 20px; top: 80px; }
+    .hero h1 { font-size: 3rem; }
+    .placeholders { gap: 20px; }
+}
+
+@media (max-width: 700px) {
+    .hero {
+        padding: 20px;
+        background-position: center 30%;
+    }
+    .hero-content {
+        padding: 24px;
+        padding-right: 24px;
+        border-radius: 14px;
+        max-width: 700px;
+    }
+    .back-btn { right: 16px; top: 16px; }
+    .next-btn { right: 16px; top: 64px; }
+    .hero h1 { font-size: 2.2rem; }
+    .placeholders { grid-template-columns: repeat(2, 1fr); }
+}

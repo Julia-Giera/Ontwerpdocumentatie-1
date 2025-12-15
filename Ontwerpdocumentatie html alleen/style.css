@@ -1,0 +1,112 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    color: #fff;
+    scroll-behavior: smooth;
+}
+
+/* HERO SECTION */
+.hero {
+    height:800px;
+    background: url('pexels-esralogy-9714727.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.hero-content {
+    background: rgba(234, 182, 118, 0.55);
+    padding: 40px 50px;
+    border-radius: 20px;
+    text-align: left;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 40px black;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero p {
+    margin: 20px 0;
+    text-align: right;
+}
+
+/* Let's Go Button */
+.scroll-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #EAB676; 
+    color: #BD581F;
+    font-weight: 600;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: 0.25s;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.35);
+
+}
+
+.scroll-btn:hover {
+    background: #e0a359;
+    color: #953f0d;
+    transform: translateY(-4px);
+}
+
+/* WEEKS SECTION */
+.weeks-section {
+    background: #0f2b1f;
+    padding: 70px 0;
+    text-align: center;
+    background: linear-gradient(to bottom, #14281C, #2E5039);
+    scroll-behavior: smooth;
+}
+
+.weeks-section h2 {
+    margin-bottom: 5px;
+}
+
+.weeks-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 120px);
+    gap: 60px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.week-box {
+    background: #EAB676;
+    color: #BD581F;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.35);
+    font-weight: 700;
+    font-size: 1.6rem;
+    padding: 25px 0;
+    width: 125px;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.week-box:hover {
+    background: #e0a359;
+    color: #953f0d;
+    transform: translateY(-4px);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 700px) {
+    .weeks-grid {
+        grid-template-columns: repeat(2, 120px);
+    }
+
+    .hero-content {
+        padding: 30px;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+}
